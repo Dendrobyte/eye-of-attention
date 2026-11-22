@@ -2,6 +2,7 @@ extends CharacterBody3D
 class_name Character1P
 
 @export var SPEED: float = 10.0
+@export var SPRINT_MULT: int = 3
 @export var JUMP_VELOCITY = 4.5
 @export var MOUSE_SENSITIVITY: float = 0.0024
 @export var RAY_LENGTH = 12
@@ -27,6 +28,8 @@ func _ready():
 	held_item_parent = get_node("Camera/HeldItem")
 	item_parent_node = get_tree().root.get_node("Main/LevelManager/ItemParent")
 
+	$MeshInstance3D.hide()
+
 func _physics_process(delta: float) -> void:
 	# this feels wrong, just to get around end game menu
 	if !GlobalState.IS_GAME_RUNNING:
@@ -39,7 +42,7 @@ func _physics_process(delta: float) -> void:
 	# TODO: Should have a boolean flag that flips in the input func
 	var MULT = 1.0
 	if Input.is_action_pressed("SPRINT"):
-		MULT = 4.0
+		MULT = SPRINT_MULT
 	
 	if Input.is_action_pressed("JUMP"):
 		velocity.y = 8
@@ -111,7 +114,6 @@ func handle_entity_interaction(entity_node: Node):
 	if entity_node as ItemBehavior: # result is interacted item		# For now, we're only doing one item at a time
 		# TODO: Check inventory size here, send a popup message explaining no pickup
 		if held_item != null:
-			print("Canonlyholdoneitematatime")
 			return
 		pick_up_item(result)
 	if entity_node as NPCBehavior: # result is NPC's wanted item name (string)

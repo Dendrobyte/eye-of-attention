@@ -15,6 +15,10 @@ default_font_size = 28
 [sub_resource type="Theme" id="Theme_h6phu"]
 default_font = ExtResource("6_yhcmu")
 
+[sub_resource type="Theme" id="Theme_ostuc"]
+default_font = ExtResource("6_yhcmu")
+default_font_size = 36
+
 [node name="StartMenu" type="Control" unique_id=153238511]
 layout_mode = 3
 anchors_preset = 15
@@ -129,7 +133,7 @@ text = "Settings"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="How to Play" type="TextureButton" parent="HomeStart/VBoxContainer" unique_id=859321560]
+[node name="HowToPlay" type="TextureButton" parent="HomeStart/VBoxContainer" unique_id=859321560]
 texture_filter = 3
 layout_mode = 2
 theme = SubResource("Theme_hixdw")
@@ -139,7 +143,7 @@ texture_hover = ExtResource("5_yhcmu")
 texture_focused = ExtResource("5_yhcmu")
 stretch_mode = 4
 
-[node name="Label" type="Label" parent="HomeStart/VBoxContainer/How to Play" unique_id=1872003420]
+[node name="Label" type="Label" parent="HomeStart/VBoxContainer/HowToPlay" unique_id=1872003420]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -205,6 +209,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="GameConfig" type="Control" parent="." unique_id=2105795899]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -316,10 +321,62 @@ stream = ExtResource("8_ostuc")
 volume_db = -13.667
 autoplay = true
 
+[node name="HowToPlay" type="Control" parent="." unique_id=661967524]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="RichTextLabel" parent="HowToPlay" unique_id=246367597]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -195.0
+offset_top = 31.0
+offset_right = 195.0
+offset_bottom = 110.0
+grow_horizontal = 2
+theme_override_colors/default_color = Color(0.21176471, 0.27058825, 0.4117647, 1)
+theme_override_colors/font_outline_color = Color(0.9933718, 0.9933718, 0.9933718, 1)
+theme_override_colors/font_shadow_color = Color(0.16833037, 0.5030578, 0.82007504, 0.80784315)
+theme_override_constants/shadow_outline_size = 1
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 11
+theme_override_fonts/normal_font = ExtResource("6_yhcmu")
+theme_override_font_sizes/normal_font_size = 76
+text = "How to Play"
+fit_content = true
+autowrap_mode = 0
+
+[node name="Description" type="RichTextLabel" parent="HowToPlay" unique_id=1554917436]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -583.0
+offset_top = 132.0
+offset_right = 579.0
+offset_bottom = 639.0
+grow_horizontal = 2
+theme = SubResource("Theme_ostuc")
+theme_override_constants/outline_size = 26
+text = "Maskerade is a memory/attention game that adds spatial reasoning to the memory card matching game.
+
+Interact with a person to see what they \"really want\" and find that item and bring it to them. The goal is to do this in the shortest time and without any errors. To get a shorter time, keep track of where items are as you go around the level interacting with the different NPCs. You can either find what someone wants, go get it, bring it back, or try to memorize where all the items are, talk to everyone, then go from there.
+
+The choice is yours!"
+fit_content = true
+autowrap_mode = 2
+horizontal_alignment = 1
+
 [connection signal="pressed" from="HomeStart/VBoxContainer/Play" to="." method="_on_play_pressed"]
 [connection signal="pressed" from="HomeStart/VBoxContainer/Settings" to="." method="_on_settings_pressed"]
-[connection signal="gui_input" from="HomeStart/VBoxContainer/How to Play" to="." method="_on_how_to_play_gui_input"]
-[connection signal="pressed" from="HomeStart/VBoxContainer/How to Play" to="." method="_on_how_to_play_pressed"]
+[connection signal="gui_input" from="HomeStart/VBoxContainer/HowToPlay" to="." method="_on_how_to_play_gui_input"]
+[connection signal="pressed" from="HomeStart/VBoxContainer/HowToPlay" to="." method="_on_how_to_play_pressed"]
 [connection signal="pressed" from="HomeStart/VBoxContainer/Credits" to="." method="_on_credits_pressed"]
 [connection signal="pressed" from="HomeStart/VBoxContainer/Quit Game" to="." method="_on_quit_pressed"]
 [connection signal="item_selected" from="GameConfig/CenterContainer/VBoxContainer/Level/LevelChoice" to="." method="_on_level_choice_item_selected"]

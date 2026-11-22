@@ -16,7 +16,7 @@ func _ready():
 
 func interact():
 	collider.disabled = true
-	scale = scale * 0.5
+	scale = scale * 1.2
 	rotation.y -= PI / 2
 	# Keeping inventory decoupled from here
 	# GlobalState.add_item_to_inventory(self) # to be revisited

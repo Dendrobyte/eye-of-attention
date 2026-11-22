@@ -107,11 +107,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -47.15975, 2.207295, 4.523862
 script = ExtResource("2_0xm2m")
 
 [node name="Camera" type="Camera3D" parent="Character" unique_id=961118087]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.172665, 0)
-fov = 50.8
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3005023, 0)
+fov = 60.0
 
 [node name="HeldItem" type="Node3D" parent="Character/Camera" unique_id=926990059]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.049438953, -0.7243767)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.42685032, -0.7243767)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Character" unique_id=429228823]
 transform = Transform3D(1, 0, 0, 0, 2.5690346, 0, 0, 0, 1, 0, 0.06826782, 0.07608318)
