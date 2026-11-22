@@ -15,6 +15,14 @@ default_font_size = 28
 [sub_resource type="Theme" id="Theme_h6phu"]
 default_font = ExtResource("6_yhcmu")
 
+[sub_resource type="Theme" id="Theme_rjjtl"]
+default_font = ExtResource("6_yhcmu")
+default_font_size = 24
+
+[sub_resource type="Theme" id="Theme_54tpi"]
+default_font = ExtResource("6_yhcmu")
+default_font_size = 36
+
 [sub_resource type="Theme" id="Theme_ostuc"]
 default_font = ExtResource("6_yhcmu")
 default_font_size = 36
@@ -52,8 +60,11 @@ the same"
 fit_content = true
 autowrap_mode = 0
 
+[node name="MenuMusic" type="AudioStreamPlayer" parent="." unique_id=122405856]
+stream = ExtResource("8_ostuc")
+volume_db = -13.667
+
 [node name="HomeStart" type="Control" parent="." unique_id=1384976429]
-visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -265,9 +276,10 @@ autowrap_mode = 0
 
 [node name="LevelChoice" type="OptionButton" parent="GameConfig/CenterContainer/VBoxContainer/Level" unique_id=103324733]
 layout_mode = 2
+theme = SubResource("Theme_rjjtl")
 theme_override_colors/font_color = Color(0.21176471, 0.27058825, 0.4117647, 1)
 theme_override_colors/font_outline_color = Color(0.9933718, 0.9933718, 0.9933718, 1)
-theme_override_constants/outline_size = 11
+theme_override_constants/outline_size = 6
 
 [node name="NPCCount" type="HBoxContainer" parent="GameConfig/CenterContainer/VBoxContainer" unique_id=511948209]
 layout_mode = 2
@@ -290,6 +302,7 @@ autowrap_mode = 0
 
 [node name="SpinBox" type="SpinBox" parent="GameConfig/CenterContainer/VBoxContainer/NPCCount" unique_id=535777062]
 layout_mode = 2
+theme = SubResource("Theme_rjjtl")
 script = ExtResource("3_w3tic")
 
 [node name="Start Game" type="TextureButton" parent="GameConfig/CenterContainer/VBoxContainer" unique_id=484221960]
@@ -316,12 +329,87 @@ text = "Start Game"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="MenuMusic" type="AudioStreamPlayer" parent="." unique_id=122405856]
-stream = ExtResource("8_ostuc")
-volume_db = -13.667
-autoplay = true
+[node name="Settings" type="Control" parent="." unique_id=71072003]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="RichTextLabel" parent="Settings" unique_id=356984945]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -195.0
+offset_top = 31.0
+offset_right = 195.0
+offset_bottom = 110.0
+grow_horizontal = 2
+theme_override_colors/default_color = Color(0.21176471, 0.27058825, 0.4117647, 1)
+theme_override_colors/font_outline_color = Color(0.9933718, 0.9933718, 0.9933718, 1)
+theme_override_colors/font_shadow_color = Color(0.16833037, 0.5030578, 0.82007504, 0.80784315)
+theme_override_constants/shadow_outline_size = 1
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 11
+theme_override_fonts/normal_font = ExtResource("6_yhcmu")
+theme_override_font_sizes/normal_font_size = 76
+text = "Settings"
+fit_content = true
+autowrap_mode = 0
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Settings" unique_id=1799198253]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -150.0
+offset_top = 142.0
+offset_right = 150.0
+offset_bottom = 338.0
+grow_horizontal = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Settings/VBoxContainer" unique_id=2034377546]
+layout_mode = 2
+
+[node name="MusicToggle" type="CheckButton" parent="Settings/VBoxContainer/HBoxContainer" unique_id=746897004]
+custom_minimum_size = Vector2(295.64, 0)
+layout_mode = 2
+theme = SubResource("Theme_54tpi")
+button_pressed = true
+text = "Music"
+
+[node name="ReturnToMenu" type="TextureButton" parent="Settings/VBoxContainer" unique_id=1848610824]
+texture_filter = 3
+layout_mode = 2
+theme = SubResource("Theme_hixdw")
+texture_normal = ExtResource("3_hys1b")
+texture_pressed = ExtResource("4_h6phu")
+texture_hover = ExtResource("5_yhcmu")
+texture_focused = ExtResource("5_yhcmu")
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="Settings/VBoxContainer/ReturnToMenu" unique_id=627090361]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_h6phu")
+theme_override_colors/font_color = Color(0.21081409, 0.26974285, 0.41074365, 1)
+theme_override_colors/font_shadow_color = Color(0.9198313, 0.9198313, 0.9198313, 0.7176471)
+theme_override_font_sizes/font_size = 40
+text = "Return to Menu"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="HowToPlay" type="Control" parent="." unique_id=661967524]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -373,6 +461,130 @@ fit_content = true
 autowrap_mode = 2
 horizontal_alignment = 1
 
+[node name="ReturnToMenu" type="TextureButton" parent="HowToPlay" unique_id=969695309]
+texture_filter = 3
+layout_mode = 0
+offset_left = 493.0
+offset_top = 579.0
+offset_right = 793.0
+offset_bottom = 643.0
+theme = SubResource("Theme_hixdw")
+texture_normal = ExtResource("3_hys1b")
+texture_pressed = ExtResource("4_h6phu")
+texture_hover = ExtResource("5_yhcmu")
+texture_focused = ExtResource("5_yhcmu")
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="HowToPlay/ReturnToMenu" unique_id=539034215]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_h6phu")
+theme_override_colors/font_color = Color(0.21081409, 0.26974285, 0.41074365, 1)
+theme_override_colors/font_shadow_color = Color(0.9198313, 0.9198313, 0.9198313, 0.7176471)
+theme_override_font_sizes/font_size = 40
+text = "Return to Menu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Credits" type="Control" parent="." unique_id=1977745710]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="RichTextLabel" parent="Credits" unique_id=1677147954]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -195.0
+offset_top = 31.0
+offset_right = 195.0
+offset_bottom = 110.0
+grow_horizontal = 2
+theme_override_colors/default_color = Color(0.21176471, 0.27058825, 0.4117647, 1)
+theme_override_colors/font_outline_color = Color(0.9933718, 0.9933718, 0.9933718, 1)
+theme_override_colors/font_shadow_color = Color(0.16833037, 0.5030578, 0.82007504, 0.80784315)
+theme_override_constants/shadow_outline_size = 1
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 11
+theme_override_fonts/normal_font = ExtResource("6_yhcmu")
+theme_override_font_sizes/normal_font_size = 76
+text = "Credits"
+fit_content = true
+autowrap_mode = 0
+
+[node name="Description" type="RichTextLabel" parent="Credits" unique_id=364977347]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -583.0
+offset_top = 132.0
+offset_right = 579.0
+offset_bottom = 639.0
+grow_horizontal = 2
+theme = SubResource("Theme_ostuc")
+theme_override_constants/outline_size = 26
+text = " Developed by Dendrobyte
+ Music is from a 2019 project, all code and assets made during the jam
+
+ Font: Randoshape - 1001freefonts.com/randoshape.font
+ Floor Texture: https://polyhaven.com/
+ Shader: github.com/eldskald/godot4-cel-shader"
+fit_content = true
+autowrap_mode = 2
+
+[node name="ReturnToMenu" type="TextureButton" parent="Credits" unique_id=989547501]
+texture_filter = 3
+layout_mode = 0
+offset_left = 493.0
+offset_top = 579.0
+offset_right = 793.0
+offset_bottom = 643.0
+theme = SubResource("Theme_hixdw")
+texture_normal = ExtResource("3_hys1b")
+texture_pressed = ExtResource("4_h6phu")
+texture_hover = ExtResource("5_yhcmu")
+texture_focused = ExtResource("5_yhcmu")
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="Credits/ReturnToMenu" unique_id=1806682800]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_h6phu")
+theme_override_colors/font_color = Color(0.21081409, 0.26974285, 0.41074365, 1)
+theme_override_colors/font_shadow_color = Color(0.9198313, 0.9198313, 0.9198313, 0.7176471)
+theme_override_font_sizes/font_size = 40
+text = "Return to Menu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Version" type="Label" parent="." unique_id=961126583]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "v"
+
 [connection signal="pressed" from="HomeStart/VBoxContainer/Play" to="." method="_on_play_pressed"]
 [connection signal="pressed" from="HomeStart/VBoxContainer/Settings" to="." method="_on_settings_pressed"]
 [connection signal="gui_input" from="HomeStart/VBoxContainer/HowToPlay" to="." method="_on_how_to_play_gui_input"]
@@ -381,3 +593,7 @@ horizontal_alignment = 1
 [connection signal="pressed" from="HomeStart/VBoxContainer/Quit Game" to="." method="_on_quit_pressed"]
 [connection signal="item_selected" from="GameConfig/CenterContainer/VBoxContainer/Level/LevelChoice" to="." method="_on_level_choice_item_selected"]
 [connection signal="pressed" from="GameConfig/CenterContainer/VBoxContainer/Start Game" to="." method="_on_start_game_pressed"]
+[connection signal="toggled" from="Settings/VBoxContainer/HBoxContainer/MusicToggle" to="." method="_on_music_toggle_toggled"]
+[connection signal="pressed" from="Settings/VBoxContainer/ReturnToMenu" to="." method="_on_return_to_menu_pressed"]
+[connection signal="pressed" from="HowToPlay/ReturnToMenu" to="." method="_on_return_to_menu_pressed"]
+[connection signal="pressed" from="Credits/ReturnToMenu" to="." method="_on_return_to_menu_pressed"]

@@ -10,7 +10,9 @@ config_version=5
 
 [application]
 
-config/name="spatial-memory-match"
+config/name="Maskerade"
+config/description="Maskerade is a memory/attention game where you interact with a person to see what they \"really want\", and have to go find that item around the level in the shortest time. You can either find what someone wants, go get it, bring it back, or try to memorize where all the items are, talk to everyone, then go from there. The choice is yours!"
+config/version="0.0.4"
 run/main_scene="uid://i2qrbjr2gdx0"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
@@ -24,7 +26,6 @@ GlobalState="*uid://db4fonokfnrv3"
 window/size/viewport_width=1280
 window/size/viewport_height=720
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
 
 [input]
 
@@ -93,6 +94,8 @@ JUMP={
 
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="mobile"
+textures/vram_compression/import_s3tc_bptc=true
+textures/vram_compression/import_etc2_astc=true
 
 [shader_globals]
 

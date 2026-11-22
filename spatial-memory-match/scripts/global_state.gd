@@ -20,12 +20,14 @@ func _enter_tree() -> void:
 	# var file_name = level_maps_dir.get_next()
 	# while file_name != "":
 	for file_name in level_maps_dir:
-		print(file_name)
 		if file_name.ends_with(".gltf"):
 			var level_name = file_name.trim_suffix(".gltf")
-			print("loaded ", level_name)
+			if level_name == "prototype_map": continue # let's not build prototype
 			LEVEL_LIST.append(level_name)
 		# file_name = level_maps_dir.get_next()
+
+## Settings ##
+var MUSIC_ENABLED = true
 
 var SELECTED_LEVEL = ""
 

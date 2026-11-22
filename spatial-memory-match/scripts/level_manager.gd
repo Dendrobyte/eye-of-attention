@@ -13,6 +13,7 @@ var OUTLINE_SHADER = preload("res://assets/shaders/outline.gdshader")
 # Debug Options
 @export_enum("prototype_map", "tutorial", "first_floor") var level_scene_name: String
 @export var no_randomize: bool = false
+@export var music_enabled: bool = true
 
 # These options mimic what can be configured in menu / game settings
 @export var npc_count = 8 # todo: wire up to menu, like this for debug
@@ -112,7 +113,8 @@ func _ready() -> void:
 	
 	GlobalState.level_manager = self
 	GlobalState.set_total_npcs(npc_count) # menu -> level manager -> state
-	$Music.play()
+	if GlobalState.MUSIC_ENABLED and music_enabled:
+		$Music.play()
 
 
 # Keeping it here feels fine... but for now
