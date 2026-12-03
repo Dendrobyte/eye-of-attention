@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bdgyd6jj3pdao"
-path.s3tc="res://.godot/imported/tiled_floor_001_diffuse_4k.jpg-e177a14d1c69101ee6da2389a32f51af.s3tc.ctex"
-path.etc2="res://.godot/imported/tiled_floor_001_diffuse_4k.jpg-e177a14d1c69101ee6da2389a32f51af.etc2.ctex"
+path.s3tc="res://godot/imported/tiled_floor_001_diffuse_4k.jpg-e177a14d1c69101ee6da2389a32f51af.s3tc.ctex"
+path.etc2="res://godot/imported/tiled_floor_001_diffuse_4k.jpg-e177a14d1c69101ee6da2389a32f51af.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/textures/tiled_floor_001_diffuse_4k.jpg"
-dest_files=["res://.godot/imported/tiled_floor_001_diffuse_4k.jpg-e177a14d1c69101ee6da2389a32f51af.s3tc.ctex", "res://.godot/imported/tiled_floor_001_diffuse_4k.jpg-e177a14d1c69101ee6da2389a32f51af.etc2.ctex"]
+dest_files=["res://godot/imported/tiled_floor_001_diffuse_4k.jpg-e177a14d1c69101ee6da2389a32f51af.s3tc.ctex", "res://godot/imported/tiled_floor_001_diffuse_4k.jpg-e177a14d1c69101ee6da2389a32f51af.etc2.ctex"]
 
 [params]
 

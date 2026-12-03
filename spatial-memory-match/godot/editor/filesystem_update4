@@ -1,0 +1,4 @@
+res://scripts/global_state.gd
+res://scripts/level_manager.gd
+res://menus/start_menu.gd
+res://menus/start_menu.tscn

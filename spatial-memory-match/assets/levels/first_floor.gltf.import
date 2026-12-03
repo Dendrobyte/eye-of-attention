@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c3nigtxtijr45"
-path="res://.godot/imported/first_floor.gltf-c5b904da6c10a2c3280dc41d2b83fb17.scn"
+path="res://godot/imported/first_floor.gltf-c5b904da6c10a2c3280dc41d2b83fb17.scn"
 
 [deps]
 
 source_file="res://assets/levels/first_floor.gltf"
-dest_files=["res://.godot/imported/first_floor.gltf-c5b904da6c10a2c3280dc41d2b83fb17.scn"]
+dest_files=["res://godot/imported/first_floor.gltf-c5b904da6c10a2c3280dc41d2b83fb17.scn"]
 
 [params]
 

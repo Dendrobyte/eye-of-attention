@@ -53,8 +53,11 @@ var ERROR_WRONG_ITEM = 0
 # TODO: make a more complex enum if need-be
 var IS_GAME_RUNNING = false # set to true in level manager
 
-func set_total_npcs(new_total_npcs):
+# NOTE: Having a generic global state is the way to go imo
+# Resetting satisfied to 0 is weird here
+func set_total_npcs_at_level_start(new_total_npcs):
 	TOTAL_NPCS = new_total_npcs
+	SATISFIED_NPCS = 0
 
 # This could be a signal emitted by each NPC and an NPC controller handles it
 # Feels like it's a better system, since expanded upon means more state modifying, but this works for this scope

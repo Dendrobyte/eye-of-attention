@@ -12,10 +12,13 @@ config_version=5
 
 config/name="Maskerade"
 config/description="Maskerade is a memory/attention game where you interact with a person to see what they \"really want\", and have to go find that item around the level in the shortest time. You can either find what someone wants, go get it, bring it back, or try to memorize where all the items are, talk to everyone, then go from there. The choice is yours!"
-config/version="0.0.4"
+config/version="0.0.5"
 run/main_scene="uid://i2qrbjr2gdx0"
+config/use_hidden_project_data_directory=false
 config/features=PackedStringArray("4.7", "Mobile")
+boot_splash/image="uid://d0xb5xu0mh478"
 config/icon="res://icon.svg"
+boot_splash/minimum_display_time=1000
 
 [autoload]
 

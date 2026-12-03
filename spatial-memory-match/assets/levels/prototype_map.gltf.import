@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://burwtgo5mraqd"
-path="res://.godot/imported/prototype_map.gltf-70141a383f7a6bd39486eb736e345c2a.scn"
+path="res://godot/imported/prototype_map.gltf-70141a383f7a6bd39486eb736e345c2a.scn"
 
 [deps]
 
 source_file="res://assets/levels/prototype_map.gltf"
-dest_files=["res://.godot/imported/prototype_map.gltf-70141a383f7a6bd39486eb736e345c2a.scn"]
+dest_files=["res://godot/imported/prototype_map.gltf-70141a383f7a6bd39486eb736e345c2a.scn"]
 
 [params]
 

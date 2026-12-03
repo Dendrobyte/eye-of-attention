@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dkhi8bos6r55b"
-path="res://.godot/imported/char_base.glb-a9fc7428883ff99b09cef561145048f9.scn"
+path="res://godot/imported/char_base.glb-a9fc7428883ff99b09cef561145048f9.scn"
 
 [deps]
 
 source_file="res://assets/char_base.glb"
-dest_files=["res://.godot/imported/char_base.glb-a9fc7428883ff99b09cef561145048f9.scn"]
+dest_files=["res://godot/imported/char_base.glb-a9fc7428883ff99b09cef561145048f9.scn"]
 
 [params]
 

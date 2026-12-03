@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://b4sqvkacmw8tr"
-path="res://.godot/imported/Menu.wav-9bd684f714ce1c8a5e4e17cb530a0604.sample"
+path="res://godot/imported/Menu.wav-9bd684f714ce1c8a5e4e17cb530a0604.sample"
 
 [deps]
 
 source_file="res://assets/sound/Menu.wav"
-dest_files=["res://.godot/imported/Menu.wav-9bd684f714ce1c8a5e4e17cb530a0604.sample"]
+dest_files=["res://godot/imported/Menu.wav-9bd684f714ce1c8a5e4e17cb530a0604.sample"]
 
 [params]
 

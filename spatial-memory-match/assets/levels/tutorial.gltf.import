@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://mre6cp3k10pq"
-path="res://.godot/imported/tutorial.gltf-a23b63c0c7abeb7295cd4350bca23c7e.scn"
+path="res://godot/imported/tutorial.gltf-a23b63c0c7abeb7295cd4350bca23c7e.scn"
 
 [deps]
 
 source_file="res://assets/levels/tutorial.gltf"
-dest_files=["res://.godot/imported/tutorial.gltf-a23b63c0c7abeb7295cd4350bca23c7e.scn"]
+dest_files=["res://godot/imported/tutorial.gltf-a23b63c0c7abeb7295cd4350bca23c7e.scn"]
 
 [params]
 

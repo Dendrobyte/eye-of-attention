@@ -112,7 +112,7 @@ func _ready() -> void:
 		npc_parent.add_child(new_npc)
 	
 	GlobalState.level_manager = self
-	GlobalState.set_total_npcs(npc_count) # menu -> level manager -> state
+	GlobalState.set_total_npcs_at_level_start(npc_count) # menu -> level manager -> state
 	if GlobalState.MUSIC_ENABLED and music_enabled:
 		$Music.play()
 

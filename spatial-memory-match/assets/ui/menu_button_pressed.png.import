@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://557885j7wup2"
-path="res://.godot/imported/menu_button_pressed.png-2e40aacded24ea69fc57001c9a1a401a.ctex"
+path="res://godot/imported/menu_button_pressed.png-2e40aacded24ea69fc57001c9a1a401a.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/ui/menu_button_pressed.png"
-dest_files=["res://.godot/imported/menu_button_pressed.png-2e40aacded24ea69fc57001c9a1a401a.ctex"]
+dest_files=["res://godot/imported/menu_button_pressed.png-2e40aacded24ea69fc57001c9a1a401a.ctex"]
 
 [params]
 

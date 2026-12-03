@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://1afhjmwpspl5"
-path="res://.godot/imported/RANDOSHAPE.ttf-f181bb1cd0da3aba341b9cdc7cf50bab.fontdata"
+path="res://godot/imported/RANDOSHAPE.ttf-f181bb1cd0da3aba341b9cdc7cf50bab.fontdata"
 
 [deps]
 
 source_file="res://assets/ui/RANDOSHAPE.ttf"
-dest_files=["res://.godot/imported/RANDOSHAPE.ttf-f181bb1cd0da3aba341b9cdc7cf50bab.fontdata"]
+dest_files=["res://godot/imported/RANDOSHAPE.ttf-f181bb1cd0da3aba341b9cdc7cf50bab.fontdata"]
 
 [params]
 

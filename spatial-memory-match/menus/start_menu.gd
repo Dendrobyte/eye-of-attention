@@ -18,6 +18,8 @@ func _ready() -> void:
 
 	if GlobalState.MUSIC_ENABLED:
 		$MenuMusic.play()
+	
+	init_settings()
 
 	$Version.text = "v" + ProjectSettings.get_setting("application/config/version", "0.0.0")
 
@@ -85,3 +87,10 @@ func _on_music_toggle_toggled(toggled_on: bool) -> void:
 		$MenuMusic.play()
 	else:
 		$MenuMusic.stop()
+
+func init_settings():
+	var music_toggle = $Settings/VBoxContainer/HBoxContainer/MusicToggle
+	if GlobalState.MUSIC_ENABLED:
+		music_toggle.button_pressed = true
+	else:
+		music_toggle.button_pressed = false
