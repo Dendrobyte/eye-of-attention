@@ -3,7 +3,6 @@ class_name Character1P
 
 @export var SPEED: float = 10.0
 @export var SPRINT_MULT: int = 3
-@export var JUMP_VELOCITY = 4.5
 @export var MOUSE_SENSITIVITY: float = 0.0024
 @export var RAY_LENGTH = 12
 
@@ -43,9 +42,6 @@ func _physics_process(delta: float) -> void:
 	var MULT = 1.0
 	if Input.is_action_pressed("SPRINT"):
 		MULT = SPRINT_MULT
-	
-	if Input.is_action_pressed("JUMP"):
-		velocity.y = 8
 
 	# Handle the movement input
 	var input_dir := Input.get_vector("MOVE_LEFT", "MOVE_RIGHT", "MOVE_FORWARD", "MOVE_BACKWARD")
